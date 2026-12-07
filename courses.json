@@ -1,0 +1,34 @@
+[
+  {
+    "_id": "DB301",
+    "title": "Нереляционные базы данных",
+    "year": 3,
+    "active": true,
+    "delivery": {"language": "ru"},
+    "topics": ["MongoDB", "Redis"]
+  },
+  {
+    "_id": "DB302",
+    "title": "Реляционные базы данных",
+    "year": 2,
+    "active": true,
+    "delivery": {"language": "ru"},
+    "topics": ["PostgreSQL"]
+  },
+  {
+    "_id": "DB303",
+    "title": "Проектирование хранилищ",
+    "year": 3,
+    "active": false,
+    "delivery": {"language": "ru"},
+    "topics": ["MongoDB"]
+  },
+  {
+    "_id": "DB304",
+    "title": "Графовые базы данных",
+    "year": 3,
+    "active": true,
+    "delivery": {"language": "kk"},
+    "topics": ["Neo4j"]
+  }
+]
